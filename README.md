@@ -38,7 +38,7 @@ Total: **66,423** lines of code across **380** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,496 · **Forks**: 467 · **Open issues**: 26 · **Contributors**: 5
+- **Stars**: 5,563 · **Forks**: 472 · **Open issues**: 26 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -82,4 +82,4 @@ Install metadata for zlib lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T02:05:41Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:42:35Z._
