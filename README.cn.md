@@ -14,14 +14,14 @@ x install zlib
 
 ## 代码洞察
 
-合计: **66,423** 行代码（覆盖前 5 种语言、共 **380** 个文件）。
+合计: **67,086** 行代码（覆盖前 5 种语言、共 **381** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Go | 63,633 | 4,811 | 4,855 | 362 |
-| JavaScript | 1,282 | 203 | 120 | 12 |
-| Html | 701 | 17 | 41 | 3 |
-| Css | 508 | 126 | 40 | 1 |
+| JavaScript | 1,351 | 208 | 122 | 12 |
+| Html | 1,191 | 24 | 65 | 4 |
+| Css | 609 | 127 | 41 | 1 |
 | Json | 108 | 0 | 0 | 2 |
 
 ## 源代码
@@ -32,46 +32,46 @@ x install zlib
 
 ## 发布
 
-- **最新版本**: `v0.0.16` (2026-11-24)
-- **最近提交**: 2026-12-06
+- **最新版本**: `v0.0.17` (2026-12-13)
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 5,732 · **Fork**: 483 · **开放 issue**: 26 · **贡献者**: 5
+- **Star**: 5,792 · **Fork**: 487 · **开放 issue**: 26 · **贡献者**: 5
 
 ## 累计统计
 
-- **发布数**: 16 · **已合并 PR**: 47 · **开放 PR**: 0 · **已关闭 issue**: 26 · **开放 issue**: 0 · **提交数**: 180
+- **发布数**: 17 · **已合并 PR**: 50 · **开放 PR**: 0 · **已关闭 issue**: 26 · **开放 issue**: 0 · **提交数**: 183
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 33 | 0 | 6 | 0 | 33 |
-| last60d | 2026-10-13 | 8 | 43 | 0 | 13 | 0 | 138 |
-| 90d | 2026-09-13 | 8 | 43 | 0 | 13 | 0 | 138 |
-| last180d | 2026-06-15 | 14 | 43 | 0 | 24 | 0 | 160 |
-| 360d | 2025-12-17 | 16 | 43 | 0 | 26 | 0 | 180 |
-| last720d | 2024-12-22 | 16 | 43 | 0 | 26 | 0 | 180 |
+| 30d | 2026-11-13 | 4 | 30 | 0 | 5 | 0 | 16 |
+| last60d | 2026-10-14 | 9 | 46 | 0 | 13 | 0 | 93 |
+| 90d | 2026-09-14 | 9 | 46 | 0 | 13 | 0 | 141 |
+| last180d | 2026-06-16 | 13 | 46 | 0 | 24 | 0 | 162 |
+| 360d | 2025-12-18 | 17 | 46 | 0 | 26 | 0 | 183 |
+| last720d | 2024-12-23 | 17 | 46 | 0 | 26 | 0 | 183 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/heartleo/zlib/releases/download/v0.0.16/checksums.txt) | 1.1 KiB | `other` |
-| [zlib_0.0.16_darwin_arm64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_darwin_arm64.mcpb) | 6.1 MiB | `native/darwin/arm64` |
-| [zlib_0.0.16_darwin_arm64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_darwin_arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
-| [zlib_0.0.16_darwin_x86_64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_darwin_x86_64.mcpb) | 6.6 MiB | `native/darwin/x64` |
-| [zlib_0.0.16_darwin_x86_64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_darwin_x86_64.tar.gz) | 6.5 MiB | `native/darwin/x64` |
-| [zlib_0.0.16_linux_arm64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_linux_arm64.mcpb) | 5.9 MiB | `native/linux/arm64` |
-| [zlib_0.0.16_linux_arm64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_linux_arm64.tar.gz) | 5.8 MiB | `native/linux/arm64` |
-| [zlib_0.0.16_linux_x86_64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_linux_x86_64.mcpb) | 6.5 MiB | `native/linux/x64` |
-| [zlib_0.0.16_linux_x86_64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_linux_x86_64.tar.gz) | 6.4 MiB | `native/linux/x64` |
-| [zlib_0.0.16_windows_arm64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_arm64.mcpb) | 6.0 MiB | `native/win/arm64` |
-| [zlib_0.0.16_windows_arm64.zip](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_arm64.zip) | 5.9 MiB | `native/win/arm64` |
-| [zlib_0.0.16_windows_x86_64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_x86_64.mcpb) | 6.6 MiB | `native/win/x64` |
-| [zlib_0.0.16_windows_x86_64.zip](https://github.com/heartleo/zlib/releases/download/v0.0.16/zlib_0.0.16_windows_x86_64.zip) | 6.6 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/heartleo/zlib/releases/download/v0.0.17/checksums.txt) | 1.1 KiB | `other` |
+| [zlib_0.0.17_darwin_arm64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_arm64.mcpb) | 6.5 MiB | `native/darwin/arm64` |
+| [zlib_0.0.17_darwin_arm64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_arm64.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
+| [zlib_0.0.17_darwin_x86_64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_x86_64.mcpb) | 7.0 MiB | `native/darwin/x64` |
+| [zlib_0.0.17_darwin_x86_64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_x86_64.tar.gz) | 6.9 MiB | `native/darwin/x64` |
+| [zlib_0.0.17_linux_arm64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_arm64.mcpb) | 6.3 MiB | `native/linux/arm64` |
+| [zlib_0.0.17_linux_arm64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_arm64.tar.gz) | 6.2 MiB | `native/linux/arm64` |
+| [zlib_0.0.17_linux_x86_64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_x86_64.mcpb) | 6.8 MiB | `native/linux/x64` |
+| [zlib_0.0.17_linux_x86_64.tar.gz](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_x86_64.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [zlib_0.0.17_windows_arm64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_arm64.mcpb) | 6.3 MiB | `native/win/arm64` |
+| [zlib_0.0.17_windows_arm64.zip](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_arm64.zip) | 6.3 MiB | `native/win/arm64` |
+| [zlib_0.0.17_windows_x86_64.mcpb](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_x86_64.mcpb) | 7.0 MiB | `native/win/x64` |
+| [zlib_0.0.17_windows_x86_64.zip](https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_x86_64.zip) | 7.0 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -82,4 +82,4 @@ zlib 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:38:42Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:44:38Z._
