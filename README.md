@@ -14,11 +14,11 @@ x install zlib
 
 ## Code insight
 
-Total: **67,356** lines of code across **384** files in the top 5 languages.
+Total: **68,435** lines of code across **389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 63,903 | 4,824 | 4,869 | 365 |
+| Go | 64,982 | 4,846 | 4,929 | 370 |
 | JavaScript | 1,351 | 208 | 122 | 12 |
 | Html | 1,191 | 24 | 65 | 4 |
 | Css | 609 | 127 | 41 | 1 |
@@ -33,27 +33,27 @@ Total: **67,356** lines of code across **384** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.0.17` (2026-12-13)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 6,512 · **Forks**: 546 · **Open issues**: 28 · **Contributors**: 5
+- **Stars**: 6,588 · **Forks**: 556 · **Open issues**: 29 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 51 · **Open PRs**: 0 · **Closed issues**: 27 · **Open issues**: 1 · **Commits**: 184
+- **Releases**: 17 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 29 · **Open issues**: 0 · **Commits**: 186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 17 | 0 | 3 | 1 | 17 |
-| last60d | 2026-10-20 | 7 | 47 | 0 | 8 | 1 | 94 |
-| 90d | 2026-09-20 | 9 | 47 | 0 | 14 | 1 | 142 |
-| last180d | 2026-06-22 | 13 | 47 | 0 | 24 | 1 | 163 |
-| 360d | 2025-12-24 | 17 | 47 | 0 | 27 | 1 | 184 |
-| last720d | 2024-12-29 | 17 | 47 | 0 | 27 | 1 | 184 |
+| 30d | 2026-11-20 | 3 | 14 | 0 | 5 | 0 | 19 |
+| last60d | 2026-10-21 | 7 | 49 | 0 | 10 | 0 | 96 |
+| 90d | 2026-09-21 | 9 | 49 | 0 | 16 | 0 | 144 |
+| last180d | 2026-06-23 | 12 | 49 | 0 | 26 | 0 | 165 |
+| 360d | 2025-12-25 | 17 | 49 | 0 | 29 | 0 | 186 |
+| last720d | 2024-12-30 | 17 | 49 | 0 | 29 | 0 | 186 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for zlib lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:04Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:47:04Z._
