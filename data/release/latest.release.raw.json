@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1164,
       "digest": "sha256:1a34d44ff3a3fb4295d41491528fc03f958008f98f02800bee013ddd0cf6ac18",
-      "download_count": 285,
+      "download_count": 557,
       "created_at": "2026-12-22T04:51:01Z",
       "updated_at": "2026-12-22T04:51:01Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7291170,
       "digest": "sha256:6113c23ad1f629060b269874e40430e12479e1343309d0f4b94651b05f147303",
-      "download_count": 7,
+      "download_count": 12,
       "created_at": "2026-12-22T04:51:01Z",
       "updated_at": "2026-12-22T04:51:02Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_darwin_arm64.mcpb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7210164,
       "digest": "sha256:ae3791810384ff94ec9ea78ff308b8a5cd9da81ed6319484d65b286af7883e35",
-      "download_count": 260,
+      "download_count": 427,
       "created_at": "2026-12-22T04:51:01Z",
       "updated_at": "2026-12-22T04:51:02Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7770343,
       "digest": "sha256:d4fc234a796cd8ed98ca5d05b0e2a175a1585f139c2051b39c7589d6f67c3cce",
-      "download_count": 9,
+      "download_count": 17,
       "created_at": "2026-12-22T04:51:02Z",
       "updated_at": "2026-12-22T04:51:03Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_darwin_x86_64.mcpb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 7694886,
       "digest": "sha256:fea1b6b981b6b00bfabe91a64ed51673d4b6c613f9e329b49ba9d1970eeedd99",
-      "download_count": 29,
+      "download_count": 59,
       "created_at": "2026-12-22T04:50:59Z",
       "updated_at": "2026-12-22T04:51:00Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_darwin_x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7013308,
       "digest": "sha256:9a7626368d4f3a08c51f95f7d76cbda3d368e2470d596ae5b7c5dde2ef5831d0",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-22T04:51:02Z",
       "updated_at": "2026-12-22T04:51:04Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_linux_arm64.mcpb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6930879,
       "digest": "sha256:3716df7a56975423e835e36242c7f7a2e5def7939422d6c97e929130d8948a96",
-      "download_count": 16,
+      "download_count": 46,
       "created_at": "2026-12-22T04:51:01Z",
       "updated_at": "2026-12-22T04:51:04Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_linux_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 7654089,
       "digest": "sha256:e4d8ef35074f0b3e499d9ef8316e1e92f32580b8ae3158ac1df107db45c446dc",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-22T04:51:03Z",
       "updated_at": "2026-12-22T04:51:04Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_linux_x86_64.mcpb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7571000,
       "digest": "sha256:3c1c4ad542fa09bc920b556da97df2326d568b4533082e0fc32592a0347f49ca",
-      "download_count": 173,
+      "download_count": 292,
       "created_at": "2026-12-22T04:50:59Z",
       "updated_at": "2026-12-22T04:51:01Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_linux_x86_64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7107014,
       "digest": "sha256:7861e98d7e9d1c81e5f21417415b1ed85137556a17260bbe34a4c1af0e31e2dd",
-      "download_count": 6,
+      "download_count": 12,
       "created_at": "2026-12-22T04:51:04Z",
       "updated_at": "2026-12-22T04:51:05Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_windows_arm64.mcpb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7027478,
       "digest": "sha256:11d09de7fc421e0d98b2f2dc082960ebdb294816376147ef42765ccfc01fd1e4",
-      "download_count": 27,
+      "download_count": 38,
       "created_at": "2026-12-22T04:50:59Z",
       "updated_at": "2026-12-22T04:51:00Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_windows_arm64.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 7864739,
       "digest": "sha256:f5888925c6f811a85cdf2624344f5f94671f22b1291558976f190705dd09e755",
-      "download_count": 11,
+      "download_count": 16,
       "created_at": "2026-12-22T04:51:04Z",
       "updated_at": "2026-12-22T04:51:05Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_windows_x86_64.mcpb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 7788916,
       "digest": "sha256:5459632be8952489f3a13ee084f4ff41193a48674772f02b66bb52516c836499",
-      "download_count": 598,
+      "download_count": 1178,
       "created_at": "2026-12-22T04:50:59Z",
       "updated_at": "2026-12-22T04:51:01Z",
       "browser_download_url": "https://github.com/heartleo/zlib/releases/download/v0.0.19/zlib_0.0.19_windows_x86_64.zip"
