@@ -38,7 +38,7 @@ Total: **91,663** lines of code across **451** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,838 · **Forks**: 581 · **Open issues**: 31 · **Contributors**: 5
+- **Stars**: 6,874 · **Forks**: 592 · **Open issues**: 31 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **91,663** lines of code across **451** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 19 | 0 | 6 | 0 | 17 |
-| last60d | 2026-10-24 | 8 | 54 | 0 | 12 | 0 | 81 |
-| 90d | 2026-09-24 | 11 | 54 | 0 | 18 | 0 | 149 |
-| last180d | 2026-06-26 | 14 | 54 | 0 | 28 | 0 | 167 |
-| 360d | 2025-12-28 | 19 | 54 | 0 | 31 | 0 | 191 |
-| last720d | 2025-01-02 | 19 | 54 | 0 | 31 | 0 | 191 |
+| 30d | 2026-11-24 | 4 | 18 | 0 | 6 | 0 | 17 |
+| last60d | 2026-10-25 | 8 | 54 | 0 | 12 | 0 | 81 |
+| 90d | 2026-09-25 | 11 | 54 | 0 | 18 | 0 | 149 |
+| last180d | 2026-06-27 | 14 | 54 | 0 | 28 | 0 | 167 |
+| 360d | 2025-12-29 | 19 | 54 | 0 | 31 | 0 | 191 |
+| last720d | 2025-01-03 | 19 | 54 | 0 | 31 | 0 | 191 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for zlib lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:01:03Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:56:21Z._
